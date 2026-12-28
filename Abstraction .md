@@ -60,6 +60,8 @@ print("Area of Rectangle:", rect.calculate_area())
 print("Area of Circle:", circ.calculate_area())
 ```
 ## Output
+```
 Area of Rectangle: 50
 Area of Circle: 153.86
+```
 ## Result
