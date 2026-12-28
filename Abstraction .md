@@ -65,3 +65,4 @@ Area of Rectangle: 50
 Area of Circle: 153.86
 ```
 ## Result
+Thus, abstraction in Python using the Shape abstract class and its subclasses Rectangle and Circle was successfully implemented and verified.
